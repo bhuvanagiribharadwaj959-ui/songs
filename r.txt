@@ -1,0 +1,14 @@
+torch
+openai-whisper
+transformers
+peft
+accelerate
+safetensors
+sentencepiece
+miniaudio
+chromadb
+sentence-transformers
+lyricsgenius
+lameenc
+DALI-dataset
+
